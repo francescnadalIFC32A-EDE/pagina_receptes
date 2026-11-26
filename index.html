@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Les últimes receptes i les més populars: postres, aperitius, begudes i plats saludables, cada setmana.">
+  <meta name="author" content="Francesc Nadal">
+  <title>Logoipsum | Receptes</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#"><img src="img/logo.png" alt="Logoipsum" width="130" height="28"></a>
+
+    <button class="circle menu-toggle" popovertarget="menu" aria-label="Obre o tanca el menú">
+      <img src="img/icona-menu.png" alt="" width="36" height="36">
+    </button>
+
+    <nav id="menu" popover aria-label="Menú principal">
+      <a href="#ultimes" class="active">Últimes receptes</a>
+      <a href="#populars">Receptes més populars</a>
+      <a href="#categories">Categories</a>
+    </nav>
+
+    <a href="#autor" class="circle account" aria-label="Sobre l'autor">
+      <img src="img/icona-usuari.png" alt="" width="36" height="36">
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="img/salsa-taronja.jpg" alt="Salsa de taronja en 10 minuts" width="1600" height="1200">
+      <div>
+        <p class="tag">Saludable</p>
+        <h1><strong>Màgia en 10 minuts</strong> Salsa de taronja</h1>
+        <a href="#" class="btn">veure recepta</a>
+      </div>
+    </section>
+
+    <nav id="categories" class="categories" aria-label="Categories de receptes">
+      <span>Veure per categoria:</span>
+      <a href="#">Aperitius</a>
+      <a href="#">Begudes</a>
+      <a href="#">Postres</a>
+      <a href="#">Saludable</a>
+    </nav>
+
+    <section id="ultimes">
+      <h2>Últimes receptes</h2>
+      <div class="grid">
+        <article>
+          <img src="img/pastis-caramel.jpg" alt="Pastís de caramel de l'àvia" width="800" height="500">
+          <h3>Pastís de caramel de l'àvia</h3>
+          <p class="tag">Saludable</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse feugiat viverra diam, ac tempus est faucibus in. Sed cursus ante vel fermentum malesuada. Fusce placerat interdum sem, id porttitor tellus semper vel. Pellentesque fringilla, velit vel egestas vestibulum, sem velit condimentum lorem, at efficitur tellus est vel nisl.</p>
+          <a href="#" class="btn">veure recepta</a>
+        </article>
+        <article>
+          <img src="img/salsa-taronja.jpg" alt="Salsa de taronja en 10 minuts" width="800" height="500">
+          <h3>Salsa de taronja en 10 minuts</h3>
+          <p class="tag">Saludable</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse feugiat viverra diam, ac tempus est faucibus in. Sed cursus ante vel fermentum malesuada. Fusce placerat interdum sem, id porttitor tellus semper vel. Pellentesque fringilla, velit vel egestas vestibulum, sem velit condimentum lorem, at efficitur tellus est vel nisl.</p>
+          <a href="#" class="btn">veure recepta</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <h2>No et perdis cap recepta</h2>
+        <p>Uneix-te a milers de subscriptors de Company i rep les nostres millors receptes cada setmana!</p>
+      </div>
+      <form action="#" method="post">
+        <label for="email" class="hidden">El teu correu electrònic</label>
+        <input type="email" id="email" name="email" placeholder="el teu correu electrònic" required>
+        <button type="submit">Subscriu-me</button>
+      </form>
+    </section>
+
+    <section id="populars">
+      <h2>Receptes més populars</h2>
+      <div class="grid">
+        <article>
+          <img src="img/pastis-caramel.jpg" alt="Pastís de caramel de l'àvia" width="800" height="500">
+          <div class="info">
+            <p class="tag">Saludable</p>
+            <h3>Pastís de caramel de l'àvia</h3>
+          </div>
+        </article>
+        <article>
+          <img src="img/salsa-taronja.jpg" alt="Salsa de taronja en 10 minuts" width="800" height="500">
+          <div class="info">
+            <p class="tag">Saludable</p>
+            <h3>Salsa de taronja en 10 minuts</h3>
+          </div>
+        </article>
+        <article>
+          <img src="img/torrada-alvocat.avif"alt="Torrada d'alvocat" width="800" height="500">
+          <div class="info">
+            <p class="tag">Pa / Dolç</p>
+            <h3>Torrada d'alvocat perfecta per esmorzar</h3>
+          </div>
+        </article>
+        <article>
+          <img src="img/parfait-fruits-del-bosc.jpg" alt="Parfait de fruits del bosc" width="800" height="500">
+          <div class="info">
+            <p class="tag">Saludable</p>
+            <h3>Parfait d'estiu de fruits del bosc</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside id="autor" class="author">
+      <img src="img/autor-jhon-doe.jpg" alt="Jhon Doe" width="400" height="400">
+      <div>
+        <p class="tag">Sobre l'autor</p>
+        <h2>Francesc Nadal</h2>
+        <p>19 anys, estudiant de dam</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div>
+      <img src="img/logo.png" alt="Logoipsum" width="130" height="28">
+      <nav class="links" aria-label="Menú del peu de pàgina">
+        <a href="#ultimes" class="active">Últimes receptes</a>
+        <a href="#populars">Receptes més populars</a>
+        <a href="#categories">Categories</a>
+      </nav>
+    </div>
+    <div class="social">
+      <a href="#"><img src="img/icona-facebook.png" alt="Facebook" width="28" height="28"></a>
+      <a href="#"><img src="img/icona-instagram.png" alt="Instagram" width="28" height="28"></a>
+      <a href="#"><img src="img/icona-twitter.png" alt="Twitter" width="28" height="28"></a>
+      <a href="#"><img src="img/icona-tiktok.png" alt="TikTok" width="28" height="28"></a>
+    </div>
+  </footer>
+
+</body>
+</html>
